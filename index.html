@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="todo__container">
+      <div class="todo__app">
+        <h3>To-Do App</h3>
+        <div class="todo__progress">
+          <div class="progress_details">
+            <h3>Keep it Up!</h3>
+            <div class="progress_bar">
+              <div class="progress"></div>
+            </div>
+          </div>
+          <div class="progress_numbers">
+            <p class="progress_completed">0 / 0</p>
+          </div>
+        </div>
+        <div class="todo__task">
+          <input type="text" id="task--input" placeholder="Add a new task..." />
+          <div class="task--add-btn">
+            <img class="plus-task" src="icon/plus-task.svg" alt="" />
+          </div>
+        </div>
+        <div class="todo__list">
+          <div class="task--list"></div>
+          <img class="empty-image" src="image/spiffo.png" alt="" />
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
